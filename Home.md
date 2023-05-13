@@ -1,5 +1,7 @@
 # Prefix keys with user mode local key sequence
 
+With following code, I can bind keys to mode maps without specifying a prefix key and all will be under my `local-leader-prefix`, unless an optional key is given.
+
 ```elisp
   (defvar local-leader-prefix "C-c")
 
